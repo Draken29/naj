@@ -1,0 +1,48 @@
+{
+  "users": [
+    {
+      "email": "maryam@gmail.com",
+      "password": "1212",
+      "role": "customer"
+    },
+    {
+      "email": "najma@gmail.com",
+      "password": "1414",
+      "role": "customer"
+    }
+  ],
+  "products": [
+    {
+      "id": 1781903796661,
+      "name": "قلادة ذهب",
+      "image": "http://localhost:3000/uploads/1781903796657.jpg",
+      "price": "15"
+    },
+    {
+      "id": 1781904324942,
+      "name": "قلادة ذهب",
+      "image": "http://localhost:3000/uploads/1781904324938.jpg",
+      "price": "15"
+    },
+    {
+      "id": 1781904345044,
+      "name": "قلادة ذهب",
+      "image": "http://localhost:3000/uploads/1781904345041.jpg",
+      "price": "15"
+    },
+    {
+      "id": 1781904358015,
+      "name": "قلادة ذهب",
+      "image": "http://localhost:3000/uploads/1781904358013.jpg",
+      "price": "15"
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1781903843243,
+      "email": "maryam@gmail.com",
+      "productName": "قلادة ذهب",
+      "date": "2026-06-19T21:17:23.243Z"
+    }
+  ]
+}
